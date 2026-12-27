@@ -19,8 +19,8 @@ Install **Flatkey Provider** from the Plugin Hub in Agent Zero, or use **Install
 
 ## Set up
 
-1. Create a key: sign in at
-   [console.flatkey.ai](https://console.flatkey.ai/keys?utm_source=agentzero&utm_medium=plugin&utm_campaign=own_agentzero),
+1. Create a key: sign up or sign in at
+   [console.flatkey.ai](https://console.flatkey.ai/sign-up?redirect=/keys&utm_source=agentzero&utm_medium=plugin&utm_campaign=own_agentzero),
    open **API Keys** and choose **Create API Key**. Keys start with `sk-`. Flatkey is prepaid, with no monthly
    plan.
 2. In Agent Zero, open **Settings** → **Models** → **Edit Presets**.
