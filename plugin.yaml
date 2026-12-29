@@ -1,6 +1,6 @@
 name: flatkey_provider
 title: Flatkey Provider
-description: Adds Flatkey as a chat model provider in Agent Zero, with DeepSeek, Qwen, GLM and MiniMax models through one API key and an OpenAI-compatible API.
+description: Adds Flatkey, an AI infrastructure platform, as a chat model provider in Agent Zero, with Gemini, DeepSeek, Qwen and GLM models through one API key and an OpenAI-compatible API.
 version: 1.0.0
 settings_sections: []
 per_project_config: false

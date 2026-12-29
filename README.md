@@ -1,8 +1,9 @@
 # Flatkey provider for Agent Zero
 
-Use [Flatkey](https://flatkey.ai/?utm_source=agentzero&utm_medium=plugin&utm_campaign=own_agentzero) in
-[Agent Zero](https://github.com/agent0ai/agent-zero) as a chat model provider: DeepSeek, Qwen, GLM, MiniMax and
-other models through one API key and an OpenAI-compatible endpoint.
+[Flatkey](https://flatkey.ai/?utm_source=agentzero&utm_medium=plugin&utm_campaign=own_agentzero) is an AI infrastructure platform with one API key for AI models and tools: images (Nano Banana 3, GPT Image 2.6), video (Seedance 2.5, Kling 4.0, Wan 3.0) and text (Gemini, DeepSeek, Qwen, Kimi, GLM).
+
+This plugin adds its chat models to [Agent Zero](https://github.com/agent0ai/agent-zero), over an
+OpenAI-compatible endpoint. For images and videos, use the same account with the [Flatkey MCP server](https://github.com/flatkey-ai/flatkey-mcp).
 
 Flatkey maintains this plugin. It is not part of Agent Zero.
 
